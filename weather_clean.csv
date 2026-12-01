@@ -1,0 +1,140 @@
+City,Country,Temperature,Wind,Local_Time
+Accra,Ghana,84,10.0,Tue 11:29 pm
+Addis Ababa,Ethiopia,59,3.0,Wed 2:29 am
+Adelaide,Australia,80,0.0,Wed 9:59 am
+Algiers,Algeria,62,0.0,Wed 12:29 am
+Almaty,Kazakhstan,41,3.0,Wed 4:29 am
+Amman,Jordan,52,1.0,Wed 2:29 am
+Amsterdam,Netherlands,43,15.0,Wed 12:29 am
+Anadyr,Russia,18,34.0,Wed 11:29 am
+Anchorage,USA,27,8.0,Tue 2:29 pm
+Ankara,Turkey,30,15.0,Wed 2:29 am
+Antananarivo,Madagascar,68,12.0,Wed 2:29 am
+Asuncion,Paraguay,77,17.0,Tue 8:29 pm
+Athens,Greece,43,13.0,Wed 1:29 am
+Atlanta,USA,58,3.0,Tue 6:29 pm
+Auckland,New Zealand,66,21.0,Wed 12:29 pm
+Bangkok,Thailand,79,6.0,Wed 6:29 am
+Barcelona,Spain,52,9.0,Wed 12:29 am
+Beijing,China,36,3.0,Wed 7:29 am
+Beirut,Lebanon,61,4.0,Wed 1:29 am
+Belgrade,Serbia,18,2.0,Wed 12:29 am
+Bengaluru,India,68,6.0,Wed 4:59 am
+Berlin,Germany,28,8.0,Wed 12:29 am
+Bogota,Colombia,61,2.0,Tue 6:29 pm
+Boston,USA,41,10.0,Tue 6:29 pm
+Brasilia,Brazil,70,9.0,Tue 8:29 pm
+Brisbane,Australia,75,3.0,Wed 9:29 am
+Brussels,Belgium,43,17.0,Wed 12:29 am
+Bucharest,Romania,18,0.0,Wed 1:29 am
+Budapest,Hungary,19,1.0,Wed 12:29 am
+Buenos Aires,Argentina,73,7.0,Tue 8:29 pm
+Cairo,Egypt,64,6.0,Wed 1:29 am
+Calgary,Canada,43,6.0,Tue 5:29 pm
+Canberra,Australia,77,13.0,Wed 10:29 am
+Cape Town,South Africa,64,12.0,Wed 1:29 am
+Caracas,Venezuela,81,5.0,Tue 7:29 pm
+Casablanca,Morocco,57,5.0,Tue 11:29 pm
+Chicago,USA,44,5.0,Tue 5:29 pm
+Copenhagen,Denmark,39,15.0,Wed 12:29 am
+Dallas,USA,69,6.0,Tue 5:29 pm
+Dar es Salaam,Tanzania,82,10.0,Wed 2:29 am
+Darwin,Australia,86,3.0,Wed 8:59 am
+Denver,USA,53,9.0,Tue 4:29 pm
+Detroit,USA,40,5.0,Tue 6:29 pm
+Dhaka,Bangladesh,72,0.0,Wed 5:29 am
+Doha,Qatar,77,5.0,Wed 2:29 am
+Dubai,United Arab Emirates,75,6.0,Wed 3:29 am
+Dublin,Ireland,46,8.0,Tue 11:29 pm
+Edmonton,Canada,30,5.0,Tue 5:29 pm
+Frankfurt,Germany,37,1.0,Wed 12:29 am
+Guatemala City,Guatemala,70,18.0,Tue 5:29 pm
+Halifax,Canada,32,16.0,Tue 7:29 pm
+Hanoi,Vietnam,73,5.0,Wed 6:29 am
+Havana,Cuba,79,5.0,Tue 7:29 pm
+Helsinki,Finland,43,8.0,Wed 1:29 am
+Hong Kong,Hong Kong,72,10.0,Wed 7:29 am
+Honolulu,USA,83,14.0,Tue 1:29 pm
+Houston,USA,69,10.0,Tue 5:29 pm
+Indianapolis,USA,47,18.0,Tue 6:29 pm
+Islamabad,Pakistan,57,0.0,Wed 4:29 am
+Istanbul,Turkey,39,21.0,Wed 2:29 am
+Jakarta,Indonesia,79,4.0,Wed 6:29 am
+Johannesburg,South Africa,73,13.0,Wed 1:29 am
+Kabul,Afghanistan,54,4.0,Wed 3:59 am
+Karachi,Pakistan,64,5.0,Wed 4:29 am
+Kathmandu,Nepal,46,0.0,Wed 5:14 am
+Khartoum,Sudan,63,6.0,Wed 1:29 am
+Kingston,Jamaica,84,16.0,Tue 6:29 pm
+Kinshasa,Congo Dem. Rep.,78,9.0,Wed 12:29 am
+Kiritimati,Kiribati,88,7.0,Wed 1:29 pm
+Kolkata,India,66,7.0,Wed 4:59 am
+Kuala Lumpur,Malaysia,75,2.0,Wed 7:29 am
+Kuwait City,Kuwait,67,13.0,Wed 2:29 am
+Kyiv,Ukraine,19,2.0,Wed 1:29 am
+La Paz,Bolivia,57,18.0,Tue 7:29 pm
+Lagos,Nigeria,81,3.0,Wed 12:29 am
+Lahore,Pakistan,55,0.0,Wed 4:29 am
+Las Vegas,USA,66,16.0,Tue 3:29 pm
+Lima,Peru,82,36.0,Tue 6:29 pm
+Lisbon,Portugal,50,6.0,Tue 11:29 pm
+London,United Kingdom,55,14.0,Tue 11:29 pm
+Los Angeles,USA,59,6.0,Tue 3:29 pm
+Madrid,Spain,37,2.0,Wed 12:29 am
+Managua,Nicaragua,90,7.0,Tue 5:29 pm
+Manila,Philippines,75,2.0,Wed 7:29 am
+Melbourne,Australia,77,26.0,Wed 10:29 am
+Mexico City,Mexico,73,6.0,Tue 5:29 pm
+Miami,USA,80,5.0,Tue 6:29 pm
+Minneapolis,USA,47,18.0,Tue 5:29 pm
+Minsk,Belarus,19,6.0,Wed 2:29 am
+Montevideo,Uruguay,70,10.0,Tue 8:29 pm
+Montréal,Canada,30,6.0,Tue 6:29 pm
+Moscow,Russia,25,2.0,Wed 2:29 am
+Mumbai,India,82,0.0,Wed 4:59 am
+Nairobi,Kenya,56,4.0,Wed 2:29 am
+Nassau,Bahamas,81,6.0,Tue 6:29 pm
+New Delhi,India,55,0.0,Wed 4:59 am
+New Orleans,USA,58,5.0,Tue 5:29 pm
+New York,USA,45,0.0,Tue 6:29 pm
+Oslo,Norway,45,20.0,Wed 12:29 am
+Ottawa,Canada,30,3.0,Tue 6:29 pm
+Paris,France,43,8.0,Wed 12:29 am
+Perth,Australia,66,6.0,Wed 7:29 am
+Philadelphia,USA,46,5.0,Tue 6:29 pm
+Phoenix,USA,81,17.0,Tue 4:29 pm
+Prague,Czechia,23,7.0,Wed 12:29 am
+Reykjavik,Iceland,30,2.0,Tue 11:29 pm
+Rio de Janeiro,Brazil,75,8.0,Tue 8:29 pm
+Riyadh,Saudi Arabia,72,8.0,Wed 2:29 am
+Rome,Italy,39,7.0,Wed 12:29 am
+Salt Lake City,USA,56,8.0,Tue 4:29 pm
+San Francisco,USA,63,10.0,Tue 3:29 pm
+San Juan,Puerto Rico,79,5.0,Tue 7:29 pm
+San Salvador,El Salvador,84,10.0,Tue 5:29 pm
+Santiago,Chile,72,14.0,Tue 8:29 pm
+Santo Domingo,Dominican Republic,87,7.0,Tue 7:29 pm
+São Paulo,Brazil,77,2.0,Tue 8:29 pm
+Seattle,USA,50,6.0,Tue 3:29 pm
+Seoul,South Korea,34,2.0,Wed 8:29 am
+Shanghai,China,61,6.0,Wed 7:29 am
+Singapore,Singapore,79,1.0,Wed 7:29 am
+Sofia,Bulgaria,15,2.0,Wed 1:29 am
+St. John's,Canada,36,46.0,Tue 7:59 pm
+Stockholm,Sweden,41,10.0,Wed 12:29 am
+Suva,Fiji,81,20.0,Wed 11:29 am
+Sydney,Australia,81,9.0,Wed 10:29 am
+Taipei,Taiwan,66,1.0,Wed 7:29 am
+Tallinn,Estonia,41,10.0,Wed 1:29 am
+Tashkent,Uzbekistan,53,2.0,Wed 4:29 am
+Tegucigalpa,Honduras,81,6.0,Tue 5:29 pm
+Tokyo,Japan,50,7.0,Wed 8:29 am
+Toronto,Canada,41,6.0,Tue 6:29 pm
+Vancouver,Canada,46,3.0,Tue 4:29 pm
+Vienna,Austria,23,15.0,Wed 12:29 am
+Warsaw,Poland,19,3.0,Wed 12:29 am
+Washington DC,USA,46,0.0,Tue 6:29 pm
+Winnipeg,Canada,33,2.0,Tue 6:29 pm
+Yangon,Myanmar,73,0.0,Wed 5:59 am
+Zagreb,Croatia,27,3.0,Wed 12:29 am
+Zürich,Switzerland,37,3.0,Wed 12:29 am
