@@ -37,12 +37,12 @@ streamlit run streamlit_app.py
 
 then go to http://localhost:8501. the dashboard reads from `weather.db` and has:
 
-- quick numbers at the top: cities, countries, avg temperature, avg wind
-- a bar chart of the warmest or coldest countries
+- quick numbers at the top: cities, avg temperature, avg wind
+- a bar chart of the warmest countries
 - a scatter plot of temperature vs wind for every city
-- a histogram of how temperatures are spread out (you can change the number of bins)
-- tables with the hottest and coldest cities, plus all the filtered data
+- a histogram of how temperatures are spread out
+- the filtered data in a table
 
-you can filter by country, temperature range and max wind speed in the sidebar and everything updates.
+you can filter by country, temperature and wind in the sidebar and everything updates.
 
 heads up: the data is a snapshot from when i scraped it, not live weather.
