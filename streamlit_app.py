@@ -23,31 +23,40 @@ filtered_df = filtered_df[filtered_df["Wind"] <= max_wind]
 if countries:
     filtered_df = filtered_df[filtered_df["Country"].isin(countries)]
 
-st.header("Summary")
-col1, col2, col3 = st.columns(3)
-with col1:
-    st.metric("Cities", len(filtered_df))
-with col2:
-    st.metric("Average Temperature", round(filtered_df["Temperature"].mean(), 1))
-with col3:
-    st.metric("Average Wind", round(filtered_df["Wind"].mean(), 1))
+if len(filtered_df) == 0:
+    st.write("No cities match these filters. Try changing them in the sidebar.")
+else:
+    st.header("Summary")
+    col1, col2, col3 = st.columns(3)
+    with col1:
+        st.metric("Cities", len(filtered_df))
+    with col2:
+        st.metric("Average Temperature (°F)", round(filtered_df["Temperature"].mean(), 1))
+    with col3:
+        st.metric("Average Wind (mph)", round(filtered_df["Wind"].mean(), 1))
 
-st.header("Average Temperature by Country")
-avg_temp = filtered_df.groupby("Country")["Temperature"].mean().reset_index()
-avg_temp = avg_temp.sort_values("Temperature", ascending=False).head(15)
-bar_chart = px.bar(avg_temp, x="Country", y="Temperature",
-                   title="Warmest Countries (Average Temperature)")
-st.plotly_chart(bar_chart)
+    st.header("Average Temperature by Country")
+    st.write("The 15 warmest countries, based on the average temperature of their cities.")
+    avg_temp = filtered_df.groupby("Country")["Temperature"].mean().reset_index()
+    avg_temp = avg_temp.sort_values("Temperature", ascending=False).head(15)
+    bar_chart = px.bar(avg_temp, x="Country", y="Temperature",
+                       title="Warmest Countries (Average Temperature)",
+                       labels={"Temperature": "Average Temperature (°F)"})
+    st.plotly_chart(bar_chart)
 
-st.header("Temperature vs. Wind")
-scatter = px.scatter(filtered_df, x="Temperature", y="Wind", color="Country",
-                     hover_data=["City"], title="Temperature vs. Wind by City")
-st.plotly_chart(scatter)
+    st.header("Temperature vs. Wind")
+    st.write("Each dot is a city. Hover over a dot to see which city it is.")
+    scatter = px.scatter(filtered_df, x="Temperature", y="Wind", color="Country",
+                         hover_data=["City"], title="Temperature vs. Wind by City",
+                         labels={"Temperature": "Temperature (°F)", "Wind": "Wind (mph)"})
+    st.plotly_chart(scatter)
 
-st.header("Temperature Distribution")
-histogram = px.histogram(filtered_df, x="Temperature", nbins=15,
-                         title="Number of Cities by Temperature")
-st.plotly_chart(histogram)
+    st.header("Temperature Distribution")
+    st.write("How many cities fall into each temperature range.")
+    histogram = px.histogram(filtered_df, x="Temperature", nbins=15,
+                             title="Number of Cities by Temperature",
+                             labels={"Temperature": "Temperature (°F)"})
+    st.plotly_chart(histogram)
 
-with st.expander("Show data"):
-    st.write(filtered_df)
+    with st.expander("Show data"):
+        st.write(filtered_df)
