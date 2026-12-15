@@ -10,7 +10,6 @@ print(raw_df.dtypes)
 print("After cleaning:", clean_df.shape[0], "rows")
 print(clean_df.dtypes)
 
-# Summary table: one row per country
 country_df = (
     clean_df.groupby("Country")
     .agg(
