@@ -28,3 +28,19 @@ The third script saves the data into a SQLite database (`weather.db`) and prints
 - `country_summary`: one row per country with its city count, average temperature and average wind
 
 It then uses SQL to show the average temperature by country and the warmest countries that have more than one city.
+
+## Dashboard
+
+```bash
+streamlit run streamlit_app.py
+```
+
+Then open http://localhost:8501. The dashboard reads the cleaned data from `weather.db` and shows:
+
+- Summary numbers: city count, country count, average temperature and average wind
+- A bar chart of the warmest or coldest countries by average temperature
+- A scatter plot of temperature vs. wind speed for each city
+- A histogram of the temperature distribution, with an adjustable number of bins
+- Tables of the hottest and coldest cities, plus the full filtered data
+
+Use the sidebar to filter by country, temperature range and maximum wind speed. Every chart and number updates to match the filters.
