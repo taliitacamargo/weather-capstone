@@ -45,9 +45,9 @@ else:
     st.plotly_chart(bar_chart)
 
     st.header("Temperature vs. Wind")
-    st.write("Each dot is a city. Hover over a dot to see which city it is.")
-    scatter = px.scatter(filtered_df, x="Temperature", y="Wind", color="Country",
-                         hover_data=["City"], title="Temperature vs. Wind by City",
+    st.write("Each dot is a city. Hover over a dot to see the city and its country.")
+    scatter = px.scatter(filtered_df, x="Temperature", y="Wind",
+                         hover_data=["City", "Country"], title="Temperature vs. Wind for Each City",
                          labels={"Temperature": "Temperature (°F)", "Wind": "Wind (mph)"})
     st.plotly_chart(scatter)
 
