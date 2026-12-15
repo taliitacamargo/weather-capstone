@@ -37,7 +37,7 @@ streamlit run streamlit_app.py
 
 then go to http://localhost:8501. the dashboard reads from `weather.db` and has:
 
-- quick numbers at the top: cities, avg temperature, avg wind
+- quick numbers at the top: cities, countries, avg temperature, avg wind
 - a bar chart of the warmest countries
 - a scatter plot of temperature vs wind for every city
 - a histogram of how temperatures are spread out
