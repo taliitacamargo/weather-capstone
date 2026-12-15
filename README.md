@@ -1,46 +1,48 @@
 # Weather Capstone
 
-This project uses Selenium to collect weather data from Time and Date and Pandas to clean and organize the data.
+for this project i scraped current weather for cities around the world from timeanddate.com using selenium, cleaned it up with pandas, saved it in a sqlite database, and made a streamlit dashboard to explore it.
 
-## Setup
+## setup
 
 ```bash
 pip install -r requirements.txt
 ```
 
-## Run the project
+## how to run it
 
 ```bash
 python3 scrape_weather.py
 python3 clean_weather.py
 ```
 
-The first script collects weather data and saves it to a CSV file. The second script cleans the data, removes duplicates and invalid values, and calculates the average temperature by country.
+`scrape_weather.py` grabs the weather table and saves it to `weather_raw.csv`. `clean_weather.py` gets rid of missing values and duplicates, turns temperature and wind into actual numbers, and saves it as `weather_clean.csv`.
 
 ```bash
 python3 save_to_database.py
 ```
 
-The third script saves the data into a SQLite database (`weather.db`) and prints the row counts before and after cleaning. It creates three tables:
+this one puts everything in `weather.db` and prints how many rows there were before and after cleaning. it makes 3 tables:
 
-- `weather_raw`: the scraped data as collected
-- `weather_clean`: the cleaned data, with numeric temperature and wind
-- `country_summary`: one row per country with its city count, average temperature and average wind
+- `weather_raw`: the data exactly how it was scraped
+- `weather_clean`: the cleaned data with temperature and wind as numbers
+- `country_summary`: one row per country with how many cities it has, avg temperature and avg wind
 
-It then uses SQL to show the average temperature by country and the warmest countries that have more than one city.
+then it runs a couple sql queries, like avg temperature by country and the warmest countries that have more than one city.
 
-## Dashboard
+## dashboard
 
 ```bash
 streamlit run streamlit_app.py
 ```
 
-Then open http://localhost:8501. The dashboard reads the cleaned data from `weather.db` and shows:
+then go to http://localhost:8501. the dashboard reads from `weather.db` and has:
 
-- Summary numbers: city count, country count, average temperature and average wind
-- A bar chart of the warmest or coldest countries by average temperature
-- A scatter plot of temperature vs. wind speed for each city
-- A histogram of the temperature distribution, with an adjustable number of bins
-- Tables of the hottest and coldest cities, plus the full filtered data
+- quick numbers at the top: cities, countries, avg temperature, avg wind
+- a bar chart of the warmest or coldest countries
+- a scatter plot of temperature vs wind for every city
+- a histogram of how temperatures are spread out (you can change the number of bins)
+- tables with the hottest and coldest cities, plus all the filtered data
 
-Use the sidebar to filter by country, temperature range and maximum wind speed. Every chart and number updates to match the filters.
+you can filter by country, temperature range and max wind speed in the sidebar and everything updates.
+
+heads up: the data is a snapshot from when i scraped it, not live weather.
