@@ -27,12 +27,14 @@ if len(filtered_df) == 0:
     st.write("No cities match these filters. Try changing them in the sidebar.")
 else:
     st.header("Summary")
-    col1, col2, col3 = st.columns(3)
+    col1, col2, col3, col4 = st.columns(4)
     with col1:
         st.metric("Cities", len(filtered_df))
     with col2:
-        st.metric("Average Temperature (°F)", round(filtered_df["Temperature"].mean(), 1))
+        st.metric("Countries", filtered_df["Country"].nunique())
     with col3:
+        st.metric("Average Temperature (°F)", round(filtered_df["Temperature"].mean(), 1))
+    with col4:
         st.metric("Average Wind (mph)", round(filtered_df["Wind"].mean(), 1))
 
     st.header("Average Temperature by Country")
